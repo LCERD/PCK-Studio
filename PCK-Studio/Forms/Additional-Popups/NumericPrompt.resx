@@ -217,13 +217,13 @@
     <value>False</value>
   </data>
   <data name="toolTipLabel.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 11</value>
+    <value>31, 11</value>
   </data>
   <data name="toolTipLabel.MinimumSize" type="System.Drawing.Size, System.Drawing">
-    <value>235, 22</value>
+    <value>0, 22</value>
   </data>
   <data name="toolTipLabel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>235, 22</value>
+    <value>179, 22</value>
   </data>
   <data name="toolTipLabel.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
