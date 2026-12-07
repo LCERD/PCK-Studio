@@ -206,7 +206,7 @@ namespace PckStudio.Controls
         {
             EditorValue.Endianness = BigEndianCheckBox.Checked ? OMI.ByteOrder.BigEndian : OMI.ByteOrder.LittleEndian;
 
-            // there should only ever by 1 but the game will only read the first one it finds. Check all of them to take potential race conditions or other reading errors or quirks with the game into account - May
+            // there should only ever be 1 but the game will only read the first one it finds. Check all of them to take potential race conditions or other reading errors or quirks with the game into account - May
             foreach (PckAsset skinDataFile in EditorValue.File.GetAssetsByType(PckAssetType.SkinDataFile))
             {
                 try
@@ -228,6 +228,22 @@ namespace PckStudio.Controls
                 catch {
                     MessageBox.Show(this, $"{skinDataFile.Filename} is an invalid SkinData file and can crash the game. Please remove or fix it.", "Cannot save PCK file", MessageBoxButtons.OK, MessageBoxIcon.Error);
                     return false;
+                }
+            }
+
+            // skins cannot have capepaths that do not exist otherwise online players will be crashed and the client player may also experience problems - May
+            var capeAssets = EditorValue.File.GetAssetsByType(PckAssetType.CapeFile);
+
+            foreach (PckAsset skinFile in EditorValue.File.GetAssetsByType(PckAssetType.SkinFile))
+            {
+                // even though skins can only have one cape, we're gonna check all of them just in case of any race conditions - May
+                foreach (var cape in skinFile.GetParameterValues("CAPEPATH"))
+                {
+                    if (capeAssets.Any(asset => Path.GetFileName(asset.Filename) == cape))
+                    {
+                        MessageBox.Show(this, $"{Path.GetFileName(skinFile.Filename)} has a defined cape that does not exist named {cape}. This will crash the game for other online players.", "Cannot save PCK file", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        return false;
+                    }
                 }
             }
 
