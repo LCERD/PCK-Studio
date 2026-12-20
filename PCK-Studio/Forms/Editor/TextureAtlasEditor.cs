@@ -42,6 +42,7 @@ namespace PckStudio.Forms.Editor
         private readonly ColorContainer _colourTable;
         private readonly ResourceCategory _resourceLocationCategory;
         private readonly Atlas _atlas;
+        private readonly string[] flowingLiquids = {"water_flow", "lava_flow"};
         public bool animationsUpdated;
 
         private AtlasTile _selectedTile;
@@ -113,7 +114,15 @@ namespace PckStudio.Forms.Editor
                 g.DrawImage(image, 0, 0, image.Width, image.Height);
 
                 SolidBrush brush = new SolidBrush(Color.FromArgb(127, Color.White));
-                g.FillRectangle(brush, allowGroupsToolStripMenuItem.Checked ? _atlas.GetTileArea(_selectedTile) : _selectedTile.GetArea(_atlas.TileSize));
+
+                string tileName = internalTileNameLabel.Text;
+
+                if (flowingLiquids.Contains(tileName))
+                {
+                    g.FillRectangle(brush, new Rectangle(new Point(_selectedTile.Row * _atlas.TileSize.Width, _selectedTile.Column * _atlas.TileSize.Height), new Size(_atlas.TileSize.Width * 2, _atlas.TileSize.Height * 2)));
+                }
+                else
+                    g.FillRectangle(brush, allowGroupsToolStripMenuItem.Checked ? _atlas.GetTileArea(_selectedTile) : _selectedTile.GetArea(_atlas.TileSize));
             }
             originalPictureBox.Invalidate();
         }
