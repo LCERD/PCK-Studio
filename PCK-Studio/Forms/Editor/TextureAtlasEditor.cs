@@ -499,8 +499,15 @@ namespace PckStudio.Forms.Editor
             };
             if (saveFileDialog.ShowDialog(this) == DialogResult.OK)
             {
-                _atlas.GetTileTexture(_selectedTile).Save(saveFileDialog.FileName, ImageFormat.Png);
-                //Process.Start("explorer.exe", $"{saveFileDialog.FileName}");
+                if(allowGroupsToolStripMenuItem.Checked && _selectedTile.IsPartOfGroup)
+                {
+                    AtlasGroup group = _selectedTile.GetGroup();
+                    Size groupSize = group.GetSize(_atlas.TileSize);
+                    Image image = EditorValue;
+                    image.GetArea(new Rectangle(group.Row * _atlas.TileSize.Width, group.Column * _atlas.TileSize.Height, groupSize.Width, groupSize.Height)).Save(saveFileDialog.FileName, ImageFormat.Png);
+                }
+                else
+                    _atlas.GetTileTexture(_selectedTile).Save(saveFileDialog.FileName, ImageFormat.Png);
             }
         }
 
