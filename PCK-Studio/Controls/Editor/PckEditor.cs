@@ -239,7 +239,7 @@ namespace PckStudio.Controls
                 // even though skins can only have one cape, we're gonna check all of them just in case of any race conditions - May
                 foreach (var cape in skinFile.GetParameterValues("CAPEPATH"))
                 {
-                    if (capeAssets.Any(asset => Path.GetFileName(asset.Filename) == cape))
+                    if (!capeAssets.Any(asset => Path.GetFileName(asset.Filename) == cape))
                     {
                         MessageBox.Show(this, $"{Path.GetFileName(skinFile.Filename)} has a defined cape that does not exist named {cape}. This will crash the game for other online players.", "Cannot save PCK file", MessageBoxButtons.OK, MessageBoxIcon.Error);
                         return false;
