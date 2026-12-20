@@ -184,7 +184,7 @@ namespace PckStudio.Forms.Editor
                 variantComboBox.Items.AddRange(tileInfo.ColourEntry.Variants.Where(colorName => _colourTable.Colors.Any(c => c.Name == colorName) || _colourTable.WaterColors.Any(c => c.Name == colorName)).ToArray());
                 
                 if (variantComboBox.Items.Count > 0)
-                    variantComboBox.SelectedIndex = 0;
+                    variantComboBox.SelectedIndex = tileInfo.ColourEntry.Variants.IndexOf(tileInfo.ColourEntry.DefaultName) + waterColors;
             }
 
             if (_selectedTile.IsPartOfGroup && allowGroupsToolStripMenuItem.Checked)
