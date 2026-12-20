@@ -150,32 +150,28 @@ namespace PckStudio.Forms.Editor
             if (_selectedTile is null)
                 return;
 
-            UpdateAtlasDisplay();
+            JsonTileInfo tileInfo = _selectedTile.GetUserDataOfType<JsonTileInfo>();
+
+            string tileName = tileInfo.InternalName;
+
+            if (flowingLiquids.Contains(tileName) && String.IsNullOrEmpty(tileInfo.DisplayName)) // find first tile of internal name to select that one instead, this is for the flowing liquid textures like lava and water
+            {
+                _selectedTile = _atlas.GetTiles().First(t => t.GetUserDataOfType<JsonTileInfo>().InternalName == tileInfo.InternalName);
+                tileInfo = _selectedTile.GetUserDataOfType<JsonTileInfo>();
+            }
+            else if(_selectedTile.IsPartOfGroup && allowGroupsToolStripMenuItem.Checked)
+            {
+                _selectedTile = _atlas[_selectedTile.GetGroup().Row, _selectedTile.GetGroup().Column];
+            }
 
             selectTilePictureBox.Image = _selectedTile.Texture;
             selectTilePictureBox.BlendColor = GetBlendColor();
             selectTilePictureBox.UseBlendColor = applyColorMaskToolStripMenuItem.Checked;
 
-            JsonTileInfo tileInfo = _selectedTile.GetUserDataOfType<JsonTileInfo>();
-
             tileNameLabel.Text = $"{tileInfo?.DisplayName}";
             internalTileNameLabel.Text = $"{tileInfo?.InternalName}";
-            if (animationButton.Enabled && (_resourceLocationCategory == ResourceCategory.ItemAtlas || _resourceLocationCategory == ResourceCategory.BlockAtlas))
-            {
-                ResourceCategory animationResourceCategory = _resourceLocationCategory == ResourceCategory.ItemAtlas ? ResourceCategory.ItemAnimation : ResourceCategory.BlockAnimation;
 
-                string animationAssetPath = $"{ResourceLocation.GetPathFromCategory(animationResourceCategory)}/{tileInfo.InternalName}";
-                bool hasAnimation = _tryGetAnimation.TryGet(animationAssetPath, out Animation animation);
-                animationButton.Text = hasAnimation ? "Edit Animation" : "Create Animation";
-
-                if (playAnimationsToolStripMenuItem.Checked && hasAnimation)
-                {
-                    selectTilePictureBox.Image = animation.CreateAnimationImage(selectTilePictureBox.BlendColor);
-                    selectTilePictureBox.Start();
-                }
-            }
-
-            setColorButton.Enabled = tileInfo.HasColourEntry;
+            UpdateAtlasDisplay();
 
             variantComboBox.Enabled = variantComboBox.Visible = tileInfo.HasColourEntry && tileInfo.ColourEntry?.Variants?.Length > 1;
             if (variantComboBox.Enabled)
@@ -201,6 +197,24 @@ namespace PckStudio.Forms.Editor
                     variantComboBox.SelectedIndex = tileInfo.ColourEntry.Variants.IndexOf(tileInfo.ColourEntry.DefaultName) + waterColors;
             }
 
+            if (animationButton.Enabled && (_resourceLocationCategory == ResourceCategory.ItemAtlas || _resourceLocationCategory == ResourceCategory.BlockAtlas))
+            {
+                ResourceCategory animationResourceCategory = _resourceLocationCategory == ResourceCategory.ItemAtlas ? ResourceCategory.ItemAnimation : ResourceCategory.BlockAnimation;
+
+                string animationAssetPath = $"{ResourceLocation.GetPathFromCategory(animationResourceCategory)}/{tileInfo.InternalName}";
+                bool hasAnimation = _tryGetAnimation.TryGet(animationAssetPath, out Animation animation);
+                animationButton.Text = hasAnimation ? "Edit Animation" : "Create Animation";
+
+                if (playAnimationsToolStripMenuItem.Checked && hasAnimation)
+                {
+                    selectTilePictureBox.UseBlendColor = false;
+                    selectTilePictureBox.Image = animation.CreateAnimationImage(selectTilePictureBox.BlendColor);
+                    selectTilePictureBox.Start();
+                }
+            }
+
+            setColorButton.Enabled = tileInfo.HasColourEntry;
+
             if (_selectedTile.IsPartOfGroup && allowGroupsToolStripMenuItem.Checked)
             {
                 AtlasGroup group = _selectedTile.GetGroup();
@@ -222,7 +236,7 @@ namespace PckStudio.Forms.Editor
                 {
                     selectTilePictureBox.Image = _atlas.GetTileTexture(_selectedTile);
                 }
-            }   
+            }
         }
         
         private static int GetSelectedImageIndex(
