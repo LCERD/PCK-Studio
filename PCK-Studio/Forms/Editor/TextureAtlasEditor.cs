@@ -171,20 +171,25 @@ namespace PckStudio.Forms.Editor
             variantComboBox.Enabled = variantComboBox.Visible = tileInfo.HasColourEntry && tileInfo.ColourEntry?.Variants?.Length > 1;
             if (variantComboBox.Enabled)
             {
+                int waterColors = 0;
+
                 if (tileInfo.ColourEntry.IsWaterColour)
                 {
                     foreach (ColorContainer.WaterColor col in _colourTable.WaterColors)
                     {
                         if(!variantComboBox.Items.Contains(col.Name))
+                        {
                             variantComboBox.Items.Add(col.Name);
+                            waterColors++;
+                        }
                     }
                 }
 
                 // TODO: only add variants that are available in the color table
                 variantComboBox.Items.AddRange(tileInfo.ColourEntry.Variants.Where(colorName => _colourTable.Colors.Any(c => c.Name == colorName) || _colourTable.WaterColors.Any(c => c.Name == colorName)).ToArray());
-                
+
                 if (variantComboBox.Items.Count > 0)
-                    variantComboBox.SelectedIndex = 0;
+                    variantComboBox.SelectedIndex = tileInfo.ColourEntry.Variants.IndexOf(tileInfo.ColourEntry.DefaultName) + waterColors;
             }
 
             if (_selectedTile.IsPartOfGroup && allowGroupsToolStripMenuItem.Checked)
