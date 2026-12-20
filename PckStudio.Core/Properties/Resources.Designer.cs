@@ -19,7 +19,7 @@ namespace PckStudio.Core.Properties {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class Resources {
@@ -72,7 +72,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;base&quot;,
@@ -94,7 +94,7 @@ namespace PckStudio.Core.Properties {
         ///					&quot;Banner_Pink&quot;,
         ///					&quot;Banner_Purple&quot;,
         ///					&quot;Banner_Red&quot;,
-        ///					&quot;Ban [rest of string was truncated]&quot;;.
+        ///					&quot;Bann [rest of string was truncated]&quot;;.
         /// </summary>
         public static string bannerData {
             get {
@@ -114,8 +114,8 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;Tile data research by MattNL&quot;,
-        ///	&quot;COMMENT_2&quot;: &quot;JSON by PhoenixARC, MattNL, and NessieHax (Miku-666)&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;Tile data research by MayNL&quot;,
+        ///	&quot;COMMENT_2&quot;: &quot;JSON by PhoenixARC, MayNL, and NessieHax (Miku-666)&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;grass_top&quot;,
@@ -136,7 +136,7 @@ namespace PckStudio.Core.Properties {
         ///			&quot;displayName&quot;: &quot;Stone&quot;
         ///		},
         ///		{
-        ///			&quot;internalName&quot;: [rest of string was truncated]&quot;;.
+        ///			&quot;internalName&quot;: &quot; [rest of string was truncated]&quot;;.
         /// </summary>
         public static string blockData {
             get {
@@ -166,7 +166,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;experience_orb_0&quot;,
@@ -187,7 +187,7 @@ namespace PckStudio.Core.Properties {
         ///			}
         ///		},
         ///		{
-        ///			&quot; [rest of string was truncated]&quot;;.
+        ///			&quot;i [rest of string was truncated]&quot;;.
         /// </summary>
         public static string experienceOrbData {
             get {
@@ -197,7 +197,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;explosion_0&quot;,
@@ -218,7 +218,7 @@ namespace PckStudio.Core.Properties {
         ///			&quot;colourEntry&quot;: {
         ///				&quot;defaultName&quot;: &quot;Particle_Explode&quot;,
         ///				&quot;variants&quot;: [
-        ///					 [rest of string was truncated]&quot;;.
+        ///					&quot; [rest of string was truncated]&quot;;.
         /// </summary>
         public static string explosionData {
             get {
@@ -238,13 +238,12 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;Tile data research by MattNL&quot;,
-        ///	&quot;COMMENT_2&quot;: &quot;JSON by PhoenixARC, MattNL, and NessieHax (Miku-666)&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;Tile data research by MayNL&quot;,
+        ///	&quot;COMMENT_2&quot;: &quot;JSON by PhoenixARC, MayNL, and NessieHax (Miku-666)&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;helmetCloth&quot;,
         ///			&quot;displayName&quot;: &quot;Leather Cap&quot;,
-        ///			&quot;allowCustomColour&quot;: true,
         ///			&quot;hasColourEntry&quot;: true,
         ///			&quot;colourEntry&quot;: {
         ///				&quot;defaultName&quot;: &quot;Armour_Default_Leather_Colour&quot;,
@@ -256,7 +255,8 @@ namespace PckStudio.Core.Properties {
         ///			&quot;displayName&quot;: &quot;Chain Helmet&quot;
         ///		},
         ///		{
-        ///			&quot;internalName&quot;:  [rest of string was truncated]&quot;;.
+        ///			&quot;internalName&quot;: &quot;helmetIron&quot;,
+        ///			&quot;displayName&quot;:  [rest of string was truncated]&quot;;.
         /// </summary>
         public static string itemData {
             get {
@@ -286,7 +286,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;player_1&quot;,
@@ -313,7 +313,7 @@ namespace PckStudio.Core.Properties {
         ///			&quot;displayName&quot;: &quot;Target Point (Unused)&quot;
         ///		},
         ///		{
-        ///			 [rest of string was truncated]&quot;;.
+        ///			&quot; [rest of string was truncated]&quot;;.
         /// </summary>
         public static string mapIconData {
             get {
@@ -333,7 +333,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;moon_phase_0&quot;,
@@ -357,7 +357,7 @@ namespace PckStudio.Core.Properties {
         ///		},
         ///		{
         ///			&quot;internalName&quot;: &quot;moon_phase_5&quot;,
-        ///			&quot;displayName&quot;: [rest of string was truncated]&quot;;.
+        ///			&quot;displayName&quot;:  [rest of string was truncated]&quot;;.
         /// </summary>
         public static string moonPhaseData {
             get {
@@ -367,7 +367,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;Kebab&quot;,
@@ -387,7 +387,7 @@ namespace PckStudio.Core.Properties {
         ///		},
         ///		{
         ///			&quot;internalName&quot;: &quot;Bomb&quot;,
-        ///			&quot;disp [rest of string was truncated]&quot;;.
+        ///			&quot;displ [rest of string was truncated]&quot;;.
         /// </summary>
         public static string paintingData {
             get {
@@ -407,7 +407,7 @@ namespace PckStudio.Core.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT_1&quot;: &quot;JSON by MattNL&quot;,
+        ///	&quot;COMMENT_1&quot;: &quot;JSON by MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;generic_0&quot;,
@@ -429,7 +429,7 @@ namespace PckStudio.Core.Properties {
         ///		{
         ///			&quot;internalName&quot;: &quot;generic_1&quot;,
         ///			&quot;displayName&quot;: &quot;Generic (Stage 2)&quot;,
-        /// [rest of string was truncated]&quot;;.
+        ///	 [rest of string was truncated]&quot;;.
         /// </summary>
         public static string particleData {
             get {

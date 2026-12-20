@@ -986,7 +986,7 @@
 			"hasColourEntry": true,
 			"colourEntry": {
 				"isWaterColour": true,
-				"defaultName": "Water_Plains",
+				"defaultName": "default",
 				"variants": [
 					"Water_Ocean",
 					"Water_Plains",
@@ -1039,7 +1039,7 @@
 			"height": 2,
 			"colourEntry": {
 				"isWaterColour": true,
-				"defaultName": "Water_Plains",
+				"defaultName": "default",
 				"variants": [
 					"Water_Ocean",
 					"Water_Plains",

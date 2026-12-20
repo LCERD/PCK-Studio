@@ -127,6 +127,22 @@ namespace PckStudio.Forms.Editor
             originalPictureBox.Invalidate();
         }
 
+        private void SetAnimatedTile(JsonTileInfo tileInfo)
+        {
+            ResourceCategory animationResourceCategory = _resourceLocationCategory == ResourceCategory.ItemAtlas ? ResourceCategory.ItemAnimation : ResourceCategory.BlockAnimation;
+
+            string animationAssetPath = $"{ResourceLocation.GetPathFromCategory(animationResourceCategory)}/{tileInfo.InternalName}";
+            bool hasAnimation = _tryGetAnimation.TryGet(animationAssetPath, out Animation animation);
+            animationButton.Text = hasAnimation ? "Edit Animation" : "Create Animation";
+
+            if (playAnimationsToolStripMenuItem.Checked && hasAnimation)
+            {
+                selectTilePictureBox.UseBlendColor = false; // stops animation for some reason when set to true??
+                selectTilePictureBox.Image = animation.CreateAnimationImage(selectTilePictureBox.BlendColor);
+                selectTilePictureBox.Start();
+            }
+        }
+
         private void SetImageDisplayed(int index)
         {
             tileNameLabel.Text = string.Empty;
@@ -176,8 +192,6 @@ namespace PckStudio.Forms.Editor
             variantComboBox.Enabled = variantComboBox.Visible = tileInfo.HasColourEntry && tileInfo.ColourEntry?.Variants?.Length > 1;
             if (variantComboBox.Enabled)
             {
-                int waterColors = 0;
-
                 if (tileInfo.ColourEntry.IsWaterColour)
                 {
                     foreach (ColorContainer.WaterColor col in _colourTable.WaterColors)
@@ -185,7 +199,6 @@ namespace PckStudio.Forms.Editor
                         if(!variantComboBox.Items.Contains(col.Name))
                         {
                             variantComboBox.Items.Add(col.Name);
-                            waterColors++;
                         }
                     }
                 }
@@ -194,23 +207,15 @@ namespace PckStudio.Forms.Editor
                 variantComboBox.Items.AddRange(tileInfo.ColourEntry.Variants.Where(colorName => _colourTable.Colors.Any(c => c.Name == colorName) || _colourTable.WaterColors.Any(c => c.Name == colorName)).ToArray());
 
                 if (variantComboBox.Items.Count > 0)
-                    variantComboBox.SelectedIndex = tileInfo.ColourEntry.Variants.IndexOf(tileInfo.ColourEntry.DefaultName) + waterColors;
+                    variantComboBox.SelectedIndex = tileInfo.ColourEntry.Variants.IndexOf(tileInfo.ColourEntry.DefaultName);
+
+                if (variantComboBox.SelectedIndex == -1)
+                    variantComboBox.SelectedIndex = 0;
             }
 
             if (animationButton.Enabled && (_resourceLocationCategory == ResourceCategory.ItemAtlas || _resourceLocationCategory == ResourceCategory.BlockAtlas))
             {
-                ResourceCategory animationResourceCategory = _resourceLocationCategory == ResourceCategory.ItemAtlas ? ResourceCategory.ItemAnimation : ResourceCategory.BlockAnimation;
 
-                string animationAssetPath = $"{ResourceLocation.GetPathFromCategory(animationResourceCategory)}/{tileInfo.InternalName}";
-                bool hasAnimation = _tryGetAnimation.TryGet(animationAssetPath, out Animation animation);
-                animationButton.Text = hasAnimation ? "Edit Animation" : "Create Animation";
-
-                if (playAnimationsToolStripMenuItem.Checked && hasAnimation)
-                {
-                    selectTilePictureBox.UseBlendColor = false;
-                    selectTilePictureBox.Image = animation.CreateAnimationImage(selectTilePictureBox.BlendColor);
-                    selectTilePictureBox.Start();
-                }
             }
 
             setColorButton.Enabled = tileInfo.HasColourEntry;
@@ -559,6 +564,7 @@ namespace PckStudio.Forms.Editor
                     return;
                 }
                 selectTilePictureBox.BlendColor = blendColor;
+                SetAnimatedTile(tileInfo);
             }
         }
 
@@ -592,6 +598,7 @@ namespace PckStudio.Forms.Editor
                 return;
 
             selectTilePictureBox.BlendColor = colorPick.Color;
+            SetAnimatedTile(_selectedTile.GetUserDataOfType<JsonTileInfo>());
             variantComboBox.Enabled = false;
             clearColorButton.Enabled = true;
         }
@@ -601,6 +608,7 @@ namespace PckStudio.Forms.Editor
             variantComboBox.Enabled = true;
 
             selectTilePictureBox.BlendColor = Color.White;
+            SetAnimatedTile(_selectedTile.GetUserDataOfType<JsonTileInfo>());
 
             clearColorButton.Enabled = false;
         }
