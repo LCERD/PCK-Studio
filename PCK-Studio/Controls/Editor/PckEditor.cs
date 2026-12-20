@@ -2774,7 +2774,7 @@ namespace PckStudio.Controls
                 {
                     if (MessageBox.Show(this,
                         $"\"{dataAsset.Filename}\" has a Skin BOX Version value that does not match the one present in this file. This can affect how your skins look in game. Would you like to transfer this value?",
-                        "Archive not converted",
+                        "Set BOX Version?",
                         MessageBoxButtons.YesNo) == DialogResult.Yes)
                     {
                         switch (dataFile.xmlVersion)
