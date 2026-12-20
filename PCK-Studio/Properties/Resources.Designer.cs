@@ -19,7 +19,7 @@ namespace PckStudio.Properties {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class Resources {
@@ -327,7 +327,7 @@ namespace PckStudio.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MattNL&quot;,
+        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;area_effect_cloud&quot;,
@@ -351,7 +351,7 @@ namespace PckStudio.Properties {
         ///		},
         ///		{
         ///			&quot;internalName&quot;: &quot;boat&quot;,
-        ///			&quot;display [rest of string was truncated]&quot;;.
+        ///			&quot;displayN [rest of string was truncated]&quot;;.
         /// </summary>
         public static string entityBehavioursData {
             get {
@@ -361,7 +361,7 @@ namespace PckStudio.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MattNL&quot;,
+        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;&quot;,
@@ -389,7 +389,7 @@ namespace PckStudio.Properties {
         ///		},
         ///		{
         ///			&quot;internalName&quot;: &quot;cat&quot;,
-        ///			&quot;displayName&quot;: &quot;Cat [PS4 [rest of string was truncated]&quot;;.
+        ///			&quot;displayName&quot;: &quot;Cat [PS4  [rest of string was truncated]&quot;;.
         /// </summary>
         public static string entityMaterialsData {
             get {
@@ -399,7 +399,7 @@ namespace PckStudio.Properties {
         
         /// <summary>
         ///   Looks up a localized string similar to {
-        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MattNL&quot;,
+        ///	&quot;COMMENT&quot;: &quot;Entity data research by NessieHax (Miku-666) and MayNL&quot;,
         ///	&quot;entries&quot;: [
         ///		{
         ///			&quot;internalName&quot;: &quot;&quot;,
@@ -427,7 +427,7 @@ namespace PckStudio.Properties {
         ///		},
         ///		{
         ///			&quot;internalName&quot;: &quot;cat&quot;,
-        ///			&quot;displayName&quot;: &quot;Cat [ [rest of string was truncated]&quot;;.
+        ///			&quot;displayName&quot;: &quot;Cat [P [rest of string was truncated]&quot;;.
         /// </summary>
         public static string entityModelsData {
             get {
@@ -1184,16 +1184,6 @@ namespace PckStudio.Properties {
         public static System.Drawing.Bitmap tools {
             get {
                 object obj = ResourceManager.GetObject("tools", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        public static System.Drawing.Bitmap trello {
-            get {
-                object obj = ResourceManager.GetObject("trello", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
