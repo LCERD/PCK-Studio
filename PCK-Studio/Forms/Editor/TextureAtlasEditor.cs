@@ -378,13 +378,47 @@ namespace PckStudio.Forms.Editor
             return Color.White;
         }
 
-        // TODO(null): check for large tile and get skip length
         protected override bool ProcessDialogKey(Keys keyData)
         {
             int up = -_atlas.Rows;
             int down = _atlas.Rows;
             int left = -1;
             int right = 1;
+
+            JsonTileInfo tileInfo = _selectedTile.GetUserDataOfType<JsonTileInfo>();
+            int width = allowGroupsToolStripMenuItem.Checked && _selectedTile.IsPartOfGroup ? _selectedTile.GetGroup().GetSize(_atlas.TileSize).Width / _atlas.TileSize.Width : tileInfo.TileWidth;
+            int height = allowGroupsToolStripMenuItem.Checked && _selectedTile.IsPartOfGroup ? _selectedTile.GetGroup().GetSize(_atlas.TileSize).Height / _atlas.TileSize.Height : tileInfo.TileHeight;
+
+            if (flowingLiquids.Contains(internalTileNameLabel.Text))
+            {
+                switch(_selectedTile.Row)
+                {
+                    case 15:
+                        left *= width;
+                        break;
+                    case 14:
+                        right *= width;
+                        break;
+                }
+
+                switch (_selectedTile.Column)
+                {
+                    case 12:
+                    case 14:
+                        down *= height;
+                        break;
+                    case 13:
+                    case 15:
+                        up *= height;
+                        break;
+                }
+            }
+            else
+            {
+                right *= width;
+                down *= height;
+            }
+
             switch (keyData)
             {
                 case Keys.R:
