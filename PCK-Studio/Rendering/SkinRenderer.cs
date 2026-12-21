@@ -86,7 +86,7 @@ namespace PckStudio.Rendering
 
         [Description("The Color used for highlighting selected cube")]
         [Category("Appearance")]
-        public Color HighlightlingColor { get; set; } = Color.Aqua;
+        public Color HighlightlingColor { get; set; } = Color.White;
 
         public bool showSelectedBoundingBox = true;
 
@@ -126,13 +126,10 @@ namespace PckStudio.Rendering
                 // set box armor visibility appropriately
                 head.HandleArmorFlags(ShowArmorMask);
                 waist.HandleArmorFlags(ShowArmorMask);
-                bodyArmor.HandleArmorFlags(ShowArmorMask);
                 belt.HandleArmorFlags(ShowArmorMask);
                 body.HandleArmorFlags(ShowArmorMask);
                 rightArm.HandleArmorFlags(ShowArmorMask);
-                rightArmArmor.HandleArmorFlags(ShowArmorMask);
                 leftArm.HandleArmorFlags(ShowArmorMask);
-                leftArmArmor.HandleArmorFlags(ShowArmorMask);
                 rightLeg.HandleArmorFlags(ShowArmorMask);
                 rightLegging.HandleArmorFlags(ShowArmorMask);
                 rightSock.HandleArmorFlags(ShowArmorMask);
@@ -253,11 +250,8 @@ namespace PckStudio.Rendering
         private CubeMeshCollection leftLeg;
         private CubeMeshCollection tool0;
         private CubeMeshCollection tool1;
-        private CubeMeshCollection bodyArmor;
         private CubeMeshCollection waist;
         private CubeMeshCollection belt;
-        private CubeMeshCollection rightArmArmor;
-        private CubeMeshCollection leftArmArmor;
         private CubeMeshCollection rightLegging;
         private CubeMeshCollection leftLegging;
         private CubeMeshCollection rightSock;
@@ -320,9 +314,9 @@ namespace PckStudio.Rendering
                 { "SOCK1"  , leftSock},
                 { "BOOT0"  , rightBoot},
                 { "BOOT1"  , leftBoot},
-                { "ARMARMOR0", rightArmArmor },
-                { "ARMARMOR1", leftArmArmor },
-                { "BODYARMOR"  , bodyArmor },
+                { "ARMARMOR0", rightArm },
+                { "ARMARMOR1", leftArm },
+                { "BODYARMOR"  , body },
                 { "BELT"  , belt },
             };
             CalculateSkinBounds();
@@ -363,20 +357,15 @@ namespace PckStudio.Rendering
             body.AddNamed("DefaultBodyOverlay", new(-4, 0, -2), new(8, 12, 4), new(16, 32), OverlayScale);
 
             waist ??= new CubeMeshCollection("Waist", GameConstants.SkinBodyTranslation.ToOpenTKVector(), GameConstants.SkinBodyPivot.ToOpenTKVector());
-            bodyArmor ??= new CubeMeshCollection("Body Armor", GameConstants.SkinBodyTranslation.ToOpenTKVector(), GameConstants.SkinBodyPivot.ToOpenTKVector());
             belt ??= new CubeMeshCollection("Belt", GameConstants.SkinBodyTranslation.ToOpenTKVector(), GameConstants.SkinBodyPivot.ToOpenTKVector());
 
             rightArm ??= new CubeMeshCollection("Right Arm", GameConstants.SkinRightArmTranslation.ToOpenTKVector(), GameConstants.SkinRightArmPivot.ToOpenTKVector());
             rightArm.AddNamed("DefaultRightArm",new(-3, -2, -2), new(4, 12, 4), new(40, 16));
             rightArm.AddNamed("DefaultRightArmOverlay", new(-3, -2, -2), new(4, 12, 4), new(40, 32), OverlayScale);
 
-            rightArmArmor ??= new CubeMeshCollection("Right Arm Armor", GameConstants.SkinRightArmTranslation.ToOpenTKVector(), GameConstants.SkinRightArmPivot.ToOpenTKVector());
-
             leftArm ??= new CubeMeshCollection("Left Arm", GameConstants.SkinLeftArmTranslation.ToOpenTKVector(), GameConstants.SkinLeftArmPivot.ToOpenTKVector());
             leftArm.AddNamed("DefaultLeftArm",new(-1, -2, -2), new(4, 12, 4), new(32, 48));
             leftArm.AddNamed("DefaultLeftArmOverlay", new(-1, -2, -2), new(4, 12, 4), new(48, 48), inflate: OverlayScale);
-
-            leftArmArmor ??= new CubeMeshCollection("Left Arm Armor", GameConstants.SkinLeftArmTranslation.ToOpenTKVector(), GameConstants.SkinLeftArmPivot.ToOpenTKVector());
 
             rightLeg ??= new CubeMeshCollection("Right Leg", GameConstants.SkinRightLegTranslation.ToOpenTKVector(), GameConstants.SkinRightLegPivot.ToOpenTKVector());
             rightLeg.AddNamed("DefaultRightLeg",new(-2, 0, -2), new(4, 12, 4), new(0, 16));
