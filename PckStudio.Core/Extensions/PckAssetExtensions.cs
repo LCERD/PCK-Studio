@@ -1,19 +1,18 @@
-﻿using System;
-using System.IO;
-using System.Linq;
-using System.Text;
-using System.Drawing;
-using System.Diagnostics;
-using System.Collections.Generic;
-
+﻿using DiscordRPC;
 using OMI.Formats.Languages;
 using OMI.Formats.Pck;
 using OMI.Workers;
-
-using PckStudio.Interfaces;
 using PckStudio.Core.Deserializer;
 using PckStudio.Core.Serializer;
 using PckStudio.Core.Skin;
+using PckStudio.Interfaces;
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.Drawing;
+using System.IO;
+using System.Linq;
+using System.Text;
 
 namespace PckStudio.Core.Extensions
 {
@@ -35,6 +34,32 @@ namespace PckStudio.Core.Extensions
             PckAsset asset = pck.CreateNewAsset(filename, filetype);
             asset.SetData(writer);
             return asset;
+        }
+
+        public static string GetSkinDisplayName(this PckAsset skin, LOCFile localizationFile)
+        {
+            if (skin.Type != PckAssetType.SkinFile)
+                throw new InvalidOperationException("Asset is not a skin.");
+
+            string displayname;
+            
+            if(skin.TryGetParameter("DISPLAYNAMEID", out displayname) && localizationFile != null) // first try to find display name ID to grab real display name if the loc file exists
+            {
+                try
+                {
+                    displayname = localizationFile.GetLocEntry("en-EN", displayname); // then try to find display name
+                    return displayname;
+                }
+                catch(Exception ex)
+                {
+                    // just continue, it's not a fatal error
+                }
+            }
+
+            if (!skin.TryGetParameter("DISPLAYNAME", out displayname)) // then try to find a listed display name
+                displayname = skin.Filename; // if all else fails, just return file name
+
+            return displayname;
         }
 
         public static Image GetTexture(this PckAsset asset)

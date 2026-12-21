@@ -1809,6 +1809,9 @@ namespace PckStudio.Controls
 
             if (dialog.ShowDialog(Handle) == true)
             {
+                LOCFile locFile;
+                TryGetLocFile(out locFile); // this is for skin display name
+
                 foreach (TreeNode node in treeViewMain.Nodes)
                 {
                     if(node == null)
@@ -1820,6 +1823,7 @@ namespace PckStudio.Controls
                     }
                     else if (node.TryGetTagData(out PckAsset asset))
                     {
+                        string filename = Settings.Default.UseSkinDisplayNameOnExtract && asset.Type == PckAssetType.SkinFile ? asset.GetSkinDisplayName(locFile) : asset.Filename;
                         extractFile(Path.Combine(dialog.ResultPath, Path.GetFileName(asset.Filename)), asset);
                     }
                 }
@@ -1850,8 +1854,11 @@ namespace PckStudio.Controls
             }
             else if (node.TryGetTagData(out PckAsset asset))
             {
+                LOCFile locFile;
+                TryGetLocFile(out locFile); // this is for skin display names
+
                 using SaveFileDialog exFile = new SaveFileDialog();
-                exFile.FileName = Path.GetFileName(asset.Filename);
+                exFile.FileName = Settings.Default.UseSkinDisplayNameOnExtract && asset.Type == PckAssetType.SkinFile ? asset.GetSkinDisplayName(locFile) : Path.GetFileName(asset.Filename);
                 exFile.Filter = Path.GetExtension(asset.Filename).Replace(".", string.Empty) + " File|*" + Path.GetExtension(asset.Filename);
                 if (exFile.ShowDialog(this) != DialogResult.OK ||
                     // Makes sure chosen directory isn't null or whitespace AKA makes sure its usable
@@ -1873,6 +1880,9 @@ namespace PckStudio.Controls
         {
             string selectedFolder = node.FullPath;
 
+            LOCFile locFile;
+            TryGetLocFile(out locFile); // this is for skin display names
+
             foreach (PckAsset asset in EditorValue.File.GetAssets().Where(asset => asset.Filename.StartsWith(selectedFolder)))
             {
                 string abbreviatedPath = Path.GetDirectoryName(asset.Filename);
@@ -1883,7 +1893,8 @@ namespace PckStudio.Controls
                 if (!Directory.Exists(finalPath))
                     Directory.CreateDirectory(finalPath);
 
-                extractFile(Path.Combine(finalPath, Path.GetFileName(asset.Filename)), asset);
+                string filename = Settings.Default.UseSkinDisplayNameOnExtract && asset.Type == PckAssetType.SkinFile ? asset.GetSkinDisplayName(locFile) : asset.Filename;
+                extractFile(Path.Combine(finalPath, Path.GetFileName(filename)), asset);
             }
         }
 
