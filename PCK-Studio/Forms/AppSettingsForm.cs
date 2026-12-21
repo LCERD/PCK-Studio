@@ -28,7 +28,8 @@ namespace PckStudio.Forms
                 ["ValidateImageDimension"] = "Validate skin dimension",
                 ["UseCustomSkinIcons"] = "Use custom icons for skins",
                 ["UseCustomCapeIcons"] = "Use custom icons for capes",
-                ["WriteParametersOnExtract"] = "Write properties file for extracted files"
+                ["UseSkinDisplayNameOnExtract"] = "Use display names for extracted skins",
+                ["WriteParametersOnExtract"] = "Write parameters file for extracted files"
             })
         {
         }

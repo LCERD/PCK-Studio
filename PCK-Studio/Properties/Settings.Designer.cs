@@ -162,5 +162,17 @@ namespace PckStudio.Properties {
                 this["WriteParametersOnExtract"] = value;
             }
         }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("False")]
+        public bool UseSkinDisplayNameOnExtract {
+            get {
+                return ((bool)(this["UseSkinDisplayNameOnExtract"]));
+            }
+            set {
+                this["UseSkinDisplayNameOnExtract"] = value;
+            }
+        }
     }
 }

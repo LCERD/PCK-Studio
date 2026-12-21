@@ -1895,7 +1895,7 @@ namespace PckStudio.Controls
 
             List<string> parameters = parameters = asset.SerializeParameters().ToList();
             parameters.Insert(0, $"{typeParam} {(int)asset.Type}");
-            if(Settings.Default.WritePropertiesOnExtract)
+            if(Settings.Default.WriteParametersOnExtract)
                 File.WriteAllLines($"{outFilePath}.txt", parameters.ToArray());
 
             asset.RemoveParameter(typeParam);
