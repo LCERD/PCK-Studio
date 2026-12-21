@@ -503,5 +503,10 @@ namespace PckStudio.Forms.Editor
         {
             Process.Start("https://minecraft.wiki/w/Skin_(Legacy_Console_Edition)");
         }
+
+        private void hideBoundingBoxCheckBox_CheckedChanged(object sender, EventArgs e)
+        {
+            renderer3D1.showSelectedBoundingBox = !hideBoundingBoxCheckBox.Checked;
+        }
     }
 }

@@ -88,6 +88,8 @@ namespace PckStudio.Rendering
         [Category("Appearance")]
         public Color HighlightlingColor { get; set; } = Color.Aqua;
 
+        public bool showSelectedBoundingBox = true;
+
         public int SelectedIndex
         {
             get => selectedIndices.Length > 0 ? selectedIndices[0] : -1;
@@ -1126,7 +1128,8 @@ namespace PckStudio.Rendering
                 }
 
                 GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.SrcColor);
-                DrawBoundingBox(boundingBoxRenderTransform, boundingBox, HighlightlingColor);
+                if(showSelectedBoundingBox)
+                    DrawBoundingBox(boundingBoxRenderTransform, boundingBox, HighlightlingColor);
                 GL.BlendFunc(BlendingFactor.SrcAlpha, BlendingFactor.OneMinusSrcAlpha);
                 
                 // Show skin bounds

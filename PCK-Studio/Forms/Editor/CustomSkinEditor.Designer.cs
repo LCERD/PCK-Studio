@@ -65,6 +65,7 @@
             this.leggingsButtonControl = new PckStudio.Controls.PictureButtonControl();
             this.bootsButtonControl = new PckStudio.Controls.PictureButtonControl();
             this.helpButton = new MetroFramework.Controls.MetroButton();
+            this.hideBoundingBoxCheckBox = new MetroFramework.Controls.MetroCheckBox();
             this.skinPartTabContextMenu.SuspendLayout();
             this.parameterTabControl.SuspendLayout();
             this.skinPartsTabPage.SuspendLayout();
@@ -414,10 +415,19 @@
             this.helpButton.UseSelectable = true;
             this.helpButton.Click += new System.EventHandler(this.helpButton_Click);
             // 
+            // hideBoundingBoxCheckBox
+            // 
+            resources.ApplyResources(this.hideBoundingBoxCheckBox, "hideBoundingBoxCheckBox");
+            this.hideBoundingBoxCheckBox.Name = "hideBoundingBoxCheckBox";
+            this.hideBoundingBoxCheckBox.Theme = MetroFramework.MetroThemeStyle.Dark;
+            this.hideBoundingBoxCheckBox.UseSelectable = true;
+            this.hideBoundingBoxCheckBox.CheckedChanged += new System.EventHandler(this.hideBoundingBoxCheckBox_CheckedChanged);
+            // 
             // CustomSkinEditor
             // 
             resources.ApplyResources(this, "$this");
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.Controls.Add(this.hideBoundingBoxCheckBox);
             this.Controls.Add(this.helpButton);
             this.Controls.Add(this.bootsButtonControl);
             this.Controls.Add(this.leggingsButtonControl);
@@ -496,5 +506,6 @@
         private Controls.PictureButtonControl leggingsButtonControl;
         private Controls.PictureButtonControl bootsButtonControl;
         private MetroFramework.Controls.MetroButton helpButton;
+        private MetroFramework.Controls.MetroCheckBox hideBoundingBoxCheckBox;
     }
 }
