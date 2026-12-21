@@ -26,8 +26,24 @@ namespace PckStudio.Core.Skin
 {
     public record SkinBOX : IEquatable<SkinBOX>
     {
-        public static readonly SkinBOX DefaultHead = new SkinBOX("HEAD", new Vector3(-4, -8, -4), new Vector3(8), Vector2.Zero);
-
+        public static readonly SkinBOX DefaultHead = SkinBOX.FromString("HEAD -4 -8 -4 8 8 8 0 0 0 0 0");
+        public static readonly SkinBOX DefaultTorso = SkinBOX.FromString("BODY -4 0 -2 8 12 4 16 16 0 0 0");
+        public static readonly SkinBOX DefaultRightArm = SkinBOX.FromString("ARM0 -3 -2 -2 4 12 4 40 16 0 0 0");
+        public static readonly SkinBOX DefaultSlimRightArm = SkinBOX.FromString("ARM0 -2 -2 -2 3 12 4 40 16 0 0 0");
+        public static readonly SkinBOX DefaultLeftArm = SkinBOX.FromString("ARM1 -1 -2 -2 4 12 4 40 16 0 1 0");
+        public static readonly SkinBOX DefaultModernLeftArm = SkinBOX.FromString("ARM1 -1 -2 -2 4 12 4 32 48 0 0 0");
+        public static readonly SkinBOX DefaultSlimLeftArm = SkinBOX.FromString("ARM1 -1 -2 -2 3 12 4 32 48 0 0 0");
+        public static readonly SkinBOX DefaultRightLeg = SkinBOX.FromString("LEG0 -2 0 -2 4 12 4 0 16 0 0 0");
+        public static readonly SkinBOX DefaultLeftLeg = SkinBOX.FromString("LEG1 -2 0 -2 4 12 4 0 16 0 1 0");
+        public static readonly SkinBOX DefaultModernLeftLeg = SkinBOX.FromString("LEG1 -2 0 -2 4 12 4 16 48 0 0 0");
+        public static readonly SkinBOX DefaultHeadwear = SkinBOX.FromString("HEADWEAR -4 -8 -4 8 8 8 32 0 0 0 0");
+        public static readonly SkinBOX DefaultJacket = SkinBOX.FromString("JACKET -4 0 -2 8 12 4 16 32 0 0 0");
+        public static readonly SkinBOX DefaultRightSleeve = SkinBOX.FromString("SLEEVE0 -3 -2 -2 4 12 4 40 32 0 0 0");
+        public static readonly SkinBOX DefaultSlimRightSleeve = SkinBOX.FromString("SLEEVE0 -2 -2 -2 3 12 4 40 32 0 0 0");
+        public static readonly SkinBOX DefaultLeftSleeve = SkinBOX.FromString("SLEEVE1 -1 -2 -2 4 12 4 48 48 0 0 0");
+        public static readonly SkinBOX DefaultSlimLeftSleeve = SkinBOX.FromString("SLEEVE1 -1 -2 -2 3 12 4 48 48 0 0 0");
+        public static readonly SkinBOX DefaulRightPant = SkinBOX.FromString("PANTS0 -2 0 -2 4 12 4 0 32 0 0 0");
+        public static readonly SkinBOX DefaulLeftPant = SkinBOX.FromString("PANTS1 -2 0 -2 4 12 4 0 48 0 0 0");
         public static readonly string[] BaseTypes = new string[]
         {
             "HEAD",

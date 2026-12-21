@@ -149,7 +149,50 @@ namespace PckStudio.Forms.Editor
 
         private void createToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            SkinBOX newBox = SkinBOX.DefaultHead;
+            SkinBOX newBox;
+            bool isSlim = skinAdjustmentsEditorControl1.GetAnim().GetFlag(SkinAnimFlag.SLIM_MODEL);
+            bool isModern = skinAdjustmentsEditorControl1.GetAnim().GetFlag(SkinAnimFlag.MODERN_WIDE_MODEL);
+
+            switch ((sender as ToolStripMenuItem).Tag)
+            {
+                case "BODY":
+                    newBox = SkinBOX.DefaultTorso;
+                    break;
+                case "ARM0":
+                    newBox = isSlim ? SkinBOX.DefaultSlimRightArm : SkinBOX.DefaultRightArm;
+                    break;
+                case "ARM1":
+                    newBox = isSlim ? SkinBOX.DefaultSlimLeftArm : isModern ? SkinBOX.DefaultModernLeftArm : SkinBOX.DefaultLeftArm;
+                    break;
+                case "LEG0":
+                    newBox = SkinBOX.DefaultRightLeg;
+                    break;
+                case "LEG1":
+                    newBox = isModern ? SkinBOX.DefaultModernLeftLeg : SkinBOX.DefaultLeftLeg;
+                    break;
+                case "HEADWEAR":
+                    newBox = SkinBOX.DefaultHeadwear;
+                    break;
+                case "JACKET":
+                    newBox = SkinBOX.DefaultJacket;
+                    break;
+                case "SLEEVE0":
+                    newBox = isSlim ? SkinBOX.DefaultSlimRightSleeve : SkinBOX.DefaultRightSleeve;
+                    break;
+                case "SLEEVE1":
+                    newBox = isSlim ? SkinBOX.DefaultSlimLeftSleeve : SkinBOX.DefaultLeftSleeve;
+                    break;
+                case "PANTS0":
+                    newBox = SkinBOX.DefaulLeftPant;
+                    break;
+                case "PANTS1":
+                    newBox = SkinBOX.DefaulRightPant;
+                    break;
+                default:
+                    newBox = SkinBOX.DefaultHead;
+                    break;
+            }
+            
             renderer3D1.ModelData.Add(newBox);
             EditorValue.Model.AdditionalBoxes.Add(newBox);
             _skinPartListBindingSource.ResetBindings(false);
@@ -507,6 +550,26 @@ namespace PckStudio.Forms.Editor
         private void hideBoundingBoxCheckBox_CheckedChanged(object sender, EventArgs e)
         {
             renderer3D1.showSelectedBoundingBox = !hideBoundingBoxCheckBox.Checked;
+        }
+
+        private void createToolStripMenuItem_DropDownOpening(object sender, EventArgs e)
+        {
+            bool isSlim = skinAdjustmentsEditorControl1.GetAnim().GetFlag(SkinAnimFlag.SLIM_MODEL);
+            bool isModern = skinAdjustmentsEditorControl1.GetAnim().GetFlag(SkinAnimFlag.MODERN_WIDE_MODEL);
+            bool isClassic = !isModern && !isSlim;
+
+            addJacketToolStripMenuItem.Visible = !isClassic;
+            addLeftSleeveToolStripMenuItem.Visible = !isClassic;
+            addRightSleeveToolStripMenuItem.Visible = !isClassic;
+            addLeftPantToolStripMenuItem.Visible = !isClassic;
+            addRightPantToolStripMenuItem.Visible = !isClassic;
+
+            addHatToolStripMenuItem.Image = addHeadToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_head : isModern ? Resources.skinAdjustments_wide_head : Resources.skinAdjustments_classic_head;
+            addJacketToolStripMenuItem.Image = addTorsoToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_body : Resources.skinAdjustments_wide_body;
+            addLeftSleeveToolStripMenuItem.Image = addLeftArmToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_left_arm : Resources.skinAdjustments_wide_left_arm;
+            addRightSleeveToolStripMenuItem.Image = addRightArmToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_right_arm : Resources.skinAdjustments_wide_right_arm;
+            addLeftPantToolStripMenuItem.Image = addLeftLegToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_left_leg : Resources.skinAdjustments_wide_legs;
+            addRightPantToolStripMenuItem.Image = addRightLegToolStripMenuItem.Image = isSlim ? Resources.skinAdjustments_slim_right_leg : Resources.skinAdjustments_wide_legs;
         }
     }
 }

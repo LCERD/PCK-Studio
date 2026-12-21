@@ -141,7 +141,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;importTextureButton.ZOrder" xml:space="preserve">
-    <value>10</value>
+    <value>12</value>
   </data>
   <data name="exportTextureButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>100, 402</value>
@@ -165,19 +165,82 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;exportTextureButton.ZOrder" xml:space="preserve">
-    <value>9</value>
+    <value>11</value>
   </data>
   <metadata name="skinPartTabContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <data name="skinPartTabContextMenu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>202, 108</value>
+  <data name="addHeadToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
   </data>
-  <data name="&gt;&gt;skinPartTabContextMenu.Name" xml:space="preserve">
-    <value>skinPartTabContextMenu</value>
+  <data name="addHeadToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Head</value>
   </data>
-  <data name="&gt;&gt;skinPartTabContextMenu.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  <data name="addTorsoToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addTorsoToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Torso</value>
+  </data>
+  <data name="addLeftArmToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addLeftArmToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Left Arm</value>
+  </data>
+  <data name="addRightArmToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addRightArmToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Right Arm</value>
+  </data>
+  <data name="addLeftLegToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addLeftLegToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Left Leg</value>
+  </data>
+  <data name="addRightLegToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addRightLegToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Right Leg</value>
+  </data>
+  <data name="addHatToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addHatToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Hat</value>
+  </data>
+  <data name="addJacketToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addJacketToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Jacket</value>
+  </data>
+  <data name="addLeftSleeveToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addLeftSleeveToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Left Sleeve</value>
+  </data>
+  <data name="addRightSleeveToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addRightSleeveToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Right Sleeve</value>
+  </data>
+  <data name="addLeftPantToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addLeftPantToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Left Pant</value>
+  </data>
+  <data name="addRightPantToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>180, 22</value>
+  </data>
+  <data name="addRightPantToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Right Pant</value>
   </data>
   <data name="createToolStripMenuItem.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
@@ -246,6 +309,15 @@
   <data name="generateUvTextureToolStripMenuItem.Text" xml:space="preserve">
     <value>Re-generate UV Texture</value>
   </data>
+  <data name="skinPartTabContextMenu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>202, 130</value>
+  </data>
+  <data name="&gt;&gt;skinPartTabContextMenu.Name" xml:space="preserve">
+    <value>skinPartTabContextMenu</value>
+  </data>
+  <data name="&gt;&gt;skinPartTabContextMenu.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="buttonDone.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Bottom, Left</value>
@@ -272,7 +344,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;buttonDone.ZOrder" xml:space="preserve">
-    <value>23</value>
+    <value>25</value>
   </data>
   <data name="importModelButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 375</value>
@@ -296,7 +368,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;importModelButton.ZOrder" xml:space="preserve">
-    <value>22</value>
+    <value>24</value>
   </data>
   <data name="exportModelButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>97, 375</value>
@@ -320,7 +392,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;exportModelButton.ZOrder" xml:space="preserve">
-    <value>21</value>
+    <value>23</value>
   </data>
   <data name="generateTextureCheckBox.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -347,7 +419,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;generateTextureCheckBox.ZOrder" xml:space="preserve">
-    <value>14</value>
+    <value>16</value>
   </data>
   <data name="skinPartListBox.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
@@ -395,7 +467,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;captureScreenshotButton.ZOrder" xml:space="preserve">
-    <value>19</value>
+    <value>21</value>
   </data>
   <data name="showToolsCheckBox.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -422,7 +494,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;showToolsCheckBox.ZOrder" xml:space="preserve">
-    <value>12</value>
+    <value>14</value>
   </data>
   <data name="skinNameLabel.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Left, Right</value>
@@ -452,55 +524,10 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;skinNameLabel.ZOrder" xml:space="preserve">
-    <value>18</value>
+    <value>20</value>
   </data>
   <data name="parameterTabControl.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
-  </data>
-  <data name="&gt;&gt;skinPartsTabPage.Name" xml:space="preserve">
-    <value>skinPartsTabPage</value>
-  </data>
-  <data name="&gt;&gt;skinPartsTabPage.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;skinPartsTabPage.Parent" xml:space="preserve">
-    <value>parameterTabControl</value>
-  </data>
-  <data name="&gt;&gt;skinPartsTabPage.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;skinOffsetsTabPage.Name" xml:space="preserve">
-    <value>skinOffsetsTabPage</value>
-  </data>
-  <data name="&gt;&gt;skinOffsetsTabPage.Type" xml:space="preserve">
-    <value>System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;skinOffsetsTabPage.Parent" xml:space="preserve">
-    <value>parameterTabControl</value>
-  </data>
-  <data name="&gt;&gt;skinOffsetsTabPage.ZOrder" xml:space="preserve">
-    <value>1</value>
-  </data>
-  <data name="parameterTabControl.Location" type="System.Drawing.Point, System.Drawing">
-    <value>632, 22</value>
-  </data>
-  <data name="parameterTabControl.Size" type="System.Drawing.Size, System.Drawing">
-    <value>165, 155</value>
-  </data>
-  <data name="parameterTabControl.TabIndex" type="System.Int32, mscorlib">
-    <value>1</value>
-  </data>
-  <data name="&gt;&gt;parameterTabControl.Name" xml:space="preserve">
-    <value>parameterTabControl</value>
-  </data>
-  <data name="&gt;&gt;parameterTabControl.Type" xml:space="preserve">
-    <value>MetroFramework.Controls.MetroTabControl, MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a</value>
-  </data>
-  <data name="&gt;&gt;parameterTabControl.Parent" xml:space="preserve">
-    <value>$this</value>
-  </data>
-  <data name="&gt;&gt;parameterTabControl.ZOrder" xml:space="preserve">
-    <value>7</value>
   </data>
   <data name="skinPartsTabPage.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 38</value>
@@ -524,6 +551,42 @@
     <value>parameterTabControl</value>
   </data>
   <data name="&gt;&gt;skinPartsTabPage.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="offsetTabContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>204, 17</value>
+  </metadata>
+  <data name="addOffsetToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 22</value>
+  </data>
+  <data name="addOffsetToolStripMenuItem.Text" xml:space="preserve">
+    <value>Add Offset</value>
+  </data>
+  <data name="removeOffsetToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
+    <value>152, 22</value>
+  </data>
+  <data name="removeOffsetToolStripMenuItem.Text" xml:space="preserve">
+    <value>Remove Offset</value>
+  </data>
+  <data name="offsetTabContextMenu.Size" type="System.Drawing.Size, System.Drawing">
+    <value>153, 48</value>
+  </data>
+  <data name="&gt;&gt;offsetTabContextMenu.Name" xml:space="preserve">
+    <value>offsetTabContextMenu</value>
+  </data>
+  <data name="&gt;&gt;offsetTabContextMenu.Type" xml:space="preserve">
+    <value>MetroFramework.Controls.MetroContextMenu, MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a</value>
+  </data>
+  <data name="offsetListBox.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="offsetListBox.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="offsetListBox.Size" type="System.Drawing.Size, System.Drawing">
+    <value>157, 113</value>
+  </data>
+  <data name="offsetListBox.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
   </data>
   <data name="&gt;&gt;offsetListBox.Name" xml:space="preserve">
@@ -562,53 +625,26 @@
   <data name="&gt;&gt;skinOffsetsTabPage.ZOrder" xml:space="preserve">
     <value>1</value>
   </data>
-  <metadata name="offsetTabContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>204, 17</value>
-  </metadata>
-  <data name="offsetTabContextMenu.Size" type="System.Drawing.Size, System.Drawing">
-    <value>153, 48</value>
+  <data name="parameterTabControl.Location" type="System.Drawing.Point, System.Drawing">
+    <value>632, 22</value>
   </data>
-  <data name="&gt;&gt;offsetTabContextMenu.Name" xml:space="preserve">
-    <value>offsetTabContextMenu</value>
+  <data name="parameterTabControl.Size" type="System.Drawing.Size, System.Drawing">
+    <value>165, 155</value>
   </data>
-  <data name="&gt;&gt;offsetTabContextMenu.Type" xml:space="preserve">
-    <value>MetroFramework.Controls.MetroContextMenu, MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a</value>
+  <data name="parameterTabControl.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
   </data>
-  <data name="offsetListBox.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
-    <value>Fill</value>
+  <data name="&gt;&gt;parameterTabControl.Name" xml:space="preserve">
+    <value>parameterTabControl</value>
   </data>
-  <data name="offsetListBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 0</value>
+  <data name="&gt;&gt;parameterTabControl.Type" xml:space="preserve">
+    <value>MetroFramework.Controls.MetroTabControl, MetroFramework, Version=1.4.0.0, Culture=neutral, PublicKeyToken=5f91a84759bf584a</value>
   </data>
-  <data name="offsetListBox.Size" type="System.Drawing.Size, System.Drawing">
-    <value>157, 113</value>
+  <data name="&gt;&gt;parameterTabControl.Parent" xml:space="preserve">
+    <value>$this</value>
   </data>
-  <data name="offsetListBox.TabIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <data name="&gt;&gt;offsetListBox.Name" xml:space="preserve">
-    <value>offsetListBox</value>
-  </data>
-  <data name="&gt;&gt;offsetListBox.Type" xml:space="preserve">
-    <value>System.Windows.Forms.ListBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="&gt;&gt;offsetListBox.Parent" xml:space="preserve">
-    <value>skinOffsetsTabPage</value>
-  </data>
-  <data name="&gt;&gt;offsetListBox.ZOrder" xml:space="preserve">
-    <value>0</value>
-  </data>
-  <data name="addOffsetToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>152, 22</value>
-  </data>
-  <data name="addOffsetToolStripMenuItem.Text" xml:space="preserve">
-    <value>Add Offset</value>
-  </data>
-  <data name="removeOffsetToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>152, 22</value>
-  </data>
-  <data name="removeOffsetToolStripMenuItem.Text" xml:space="preserve">
-    <value>Remove Offset</value>
+  <data name="&gt;&gt;parameterTabControl.ZOrder" xml:space="preserve">
+    <value>9</value>
   </data>
   <data name="renderer3D1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Top, Bottom, Left, Right</value>
@@ -632,7 +668,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;renderer3D1.ZOrder" xml:space="preserve">
-    <value>20</value>
+    <value>22</value>
   </data>
   <data name="uvPictureBox.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
     <value>Zoom</value>
@@ -641,7 +677,7 @@
     <value>NoControl</value>
   </data>
   <data name="uvPictureBox.Location" type="System.Drawing.Point, System.Drawing">
-    <value>23, 63</value>
+    <value>20, 63</value>
   </data>
   <data name="uvPictureBox.Size" type="System.Drawing.Size, System.Drawing">
     <value>160, 160</value>
@@ -662,7 +698,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;uvPictureBox.ZOrder" xml:space="preserve">
-    <value>15</value>
+    <value>17</value>
   </data>
   <data name="centerSelectionCheckbox.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -689,7 +725,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;centerSelectionCheckbox.ZOrder" xml:space="preserve">
-    <value>13</value>
+    <value>15</value>
   </data>
   <data name="textureSizeLabel.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -719,7 +755,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;textureSizeLabel.ZOrder" xml:space="preserve">
-    <value>11</value>
+    <value>13</value>
   </data>
   <data name="renderSettingsButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>97, 429</value>
@@ -743,7 +779,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;renderSettingsButton.ZOrder" xml:space="preserve">
-    <value>17</value>
+    <value>19</value>
   </data>
   <data name="exportTemplateButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 429</value>
@@ -767,7 +803,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;exportTemplateButton.ZOrder" xml:space="preserve">
-    <value>16</value>
+    <value>18</value>
   </data>
   <data name="boxEditorControl1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -794,7 +830,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;boxEditorControl1.ZOrder" xml:space="preserve">
-    <value>8</value>
+    <value>10</value>
   </data>
   <data name="skinAdjustmentsEditorControl1.Anchor" type="System.Windows.Forms.AnchorStyles, System.Windows.Forms">
     <value>Bottom, Right</value>
@@ -818,7 +854,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;skinAdjustmentsEditorControl1.ZOrder" xml:space="preserve">
-    <value>6</value>
+    <value>8</value>
   </data>
   <data name="helmetButtonControl.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -845,7 +881,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;helmetButtonControl.ZOrder" xml:space="preserve">
-    <value>5</value>
+    <value>7</value>
   </data>
   <data name="chestplateButtonControl.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -872,7 +908,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;chestplateButtonControl.ZOrder" xml:space="preserve">
-    <value>4</value>
+    <value>6</value>
   </data>
   <data name="leggingsButtonControl.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -899,7 +935,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;leggingsButtonControl.ZOrder" xml:space="preserve">
-    <value>3</value>
+    <value>5</value>
   </data>
   <data name="bootsButtonControl.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
     <value>NoControl</value>
@@ -926,7 +962,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;bootsButtonControl.ZOrder" xml:space="preserve">
-    <value>2</value>
+    <value>4</value>
   </data>
   <data name="helpButton.Location" type="System.Drawing.Point, System.Drawing">
     <value>3, 483</value>
@@ -950,7 +986,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;helpButton.ZOrder" xml:space="preserve">
-    <value>1</value>
+    <value>3</value>
   </data>
   <data name="hideBoundingBoxCheckBox.AutoSize" type="System.Boolean, mscorlib">
     <value>True</value>
@@ -977,7 +1013,7 @@
     <value>$this</value>
   </data>
   <data name="&gt;&gt;hideBoundingBoxCheckBox.ZOrder" xml:space="preserve">
-    <value>0</value>
+    <value>2</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -3510,6 +3546,78 @@
     <value>createToolStripMenuItem</value>
   </data>
   <data name="&gt;&gt;createToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addHeadToolStripMenuItem.Name" xml:space="preserve">
+    <value>addHeadToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addHeadToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addTorsoToolStripMenuItem.Name" xml:space="preserve">
+    <value>addTorsoToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addTorsoToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addLeftArmToolStripMenuItem.Name" xml:space="preserve">
+    <value>addLeftArmToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addLeftArmToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addRightArmToolStripMenuItem.Name" xml:space="preserve">
+    <value>addRightArmToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addRightArmToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addLeftLegToolStripMenuItem.Name" xml:space="preserve">
+    <value>addLeftLegToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addLeftLegToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addRightLegToolStripMenuItem.Name" xml:space="preserve">
+    <value>addRightLegToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addRightLegToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addHatToolStripMenuItem.Name" xml:space="preserve">
+    <value>addHatToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addHatToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addJacketToolStripMenuItem.Name" xml:space="preserve">
+    <value>addJacketToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addJacketToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addLeftSleeveToolStripMenuItem.Name" xml:space="preserve">
+    <value>addLeftSleeveToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addLeftSleeveToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addRightSleeveToolStripMenuItem.Name" xml:space="preserve">
+    <value>addRightSleeveToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addRightSleeveToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addLeftPantToolStripMenuItem.Name" xml:space="preserve">
+    <value>addLeftPantToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addLeftPantToolStripMenuItem.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;addRightPantToolStripMenuItem.Name" xml:space="preserve">
+    <value>addRightPantToolStripMenuItem</value>
+  </data>
+  <data name="&gt;&gt;addRightPantToolStripMenuItem.Type" xml:space="preserve">
     <value>System.Windows.Forms.ToolStripMenuItem, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
   <data name="&gt;&gt;cloneToolStripMenuItem.Name" xml:space="preserve">

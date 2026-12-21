@@ -34,6 +34,18 @@
             this.exportTextureButton = new MetroFramework.Controls.MetroButton();
             this.skinPartTabContextMenu = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.createToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addHeadToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addTorsoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addLeftArmToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addRightArmToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addLeftLegToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addRightLegToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addHatToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addJacketToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addLeftSleeveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addRightSleeveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addLeftPantToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addRightPantToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.cloneToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.generateUvTextureToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -109,9 +121,118 @@
             // 
             // createToolStripMenuItem
             // 
+            this.createToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.addHeadToolStripMenuItem,
+            this.addTorsoToolStripMenuItem,
+            this.addLeftArmToolStripMenuItem,
+            this.addRightArmToolStripMenuItem,
+            this.addLeftLegToolStripMenuItem,
+            this.addRightLegToolStripMenuItem,
+            this.addHatToolStripMenuItem,
+            this.addJacketToolStripMenuItem,
+            this.addLeftSleeveToolStripMenuItem,
+            this.addRightSleeveToolStripMenuItem,
+            this.addLeftPantToolStripMenuItem,
+            this.addRightPantToolStripMenuItem});
             resources.ApplyResources(this.createToolStripMenuItem, "createToolStripMenuItem");
             this.createToolStripMenuItem.Name = "createToolStripMenuItem";
-            this.createToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            this.createToolStripMenuItem.DropDownOpening += new System.EventHandler(this.createToolStripMenuItem_DropDownOpening);
+            // 
+            // addHeadToolStripMenuItem
+            // 
+            this.addHeadToolStripMenuItem.Name = "addHeadToolStripMenuItem";
+            resources.ApplyResources(this.addHeadToolStripMenuItem, "addHeadToolStripMenuItem");
+            this.addHeadToolStripMenuItem.Tag = "HEAD";
+            this.addHeadToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addHeadToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addTorsoToolStripMenuItem
+            // 
+            this.addTorsoToolStripMenuItem.Name = "addTorsoToolStripMenuItem";
+            resources.ApplyResources(this.addTorsoToolStripMenuItem, "addTorsoToolStripMenuItem");
+            this.addTorsoToolStripMenuItem.Tag = "BODY";
+            this.addTorsoToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addTorsoToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addLeftArmToolStripMenuItem
+            // 
+            this.addLeftArmToolStripMenuItem.Name = "addLeftArmToolStripMenuItem";
+            resources.ApplyResources(this.addLeftArmToolStripMenuItem, "addLeftArmToolStripMenuItem");
+            this.addLeftArmToolStripMenuItem.Tag = "ARM1";
+            this.addLeftArmToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addLeftArmToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addRightArmToolStripMenuItem
+            // 
+            this.addRightArmToolStripMenuItem.Name = "addRightArmToolStripMenuItem";
+            resources.ApplyResources(this.addRightArmToolStripMenuItem, "addRightArmToolStripMenuItem");
+            this.addRightArmToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addRightArmToolStripMenuItem.Tag = "ARM0";
+            this.addRightArmToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addLeftLegToolStripMenuItem
+            // 
+            this.addLeftLegToolStripMenuItem.Name = "addLeftLegToolStripMenuItem";
+            resources.ApplyResources(this.addLeftLegToolStripMenuItem, "addLeftLegToolStripMenuItem");
+            this.addLeftLegToolStripMenuItem.Tag = "LEG1";
+            this.addLeftLegToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addLeftLegToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addRightLegToolStripMenuItem
+            // 
+            this.addRightLegToolStripMenuItem.Name = "addRightLegToolStripMenuItem";
+            resources.ApplyResources(this.addRightLegToolStripMenuItem, "addRightLegToolStripMenuItem");
+            this.addRightLegToolStripMenuItem.Tag = "LEG0";
+            this.addRightLegToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addRightLegToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addHatToolStripMenuItem
+            // 
+            this.addHatToolStripMenuItem.Name = "addHatToolStripMenuItem";
+            resources.ApplyResources(this.addHatToolStripMenuItem, "addHatToolStripMenuItem");
+            this.addHatToolStripMenuItem.Tag = "HEADWEAR";
+            this.addHatToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addHatToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addJacketToolStripMenuItem
+            // 
+            this.addJacketToolStripMenuItem.Name = "addJacketToolStripMenuItem";
+            resources.ApplyResources(this.addJacketToolStripMenuItem, "addJacketToolStripMenuItem");
+            this.addJacketToolStripMenuItem.Tag = "JACKET";
+            this.addJacketToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addJacketToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addLeftSleeveToolStripMenuItem
+            // 
+            this.addLeftSleeveToolStripMenuItem.Name = "addLeftSleeveToolStripMenuItem";
+            resources.ApplyResources(this.addLeftSleeveToolStripMenuItem, "addLeftSleeveToolStripMenuItem");
+            this.addLeftSleeveToolStripMenuItem.Tag = "SLEEVE1";
+            this.addLeftSleeveToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addLeftSleeveToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addRightSleeveToolStripMenuItem
+            // 
+            this.addRightSleeveToolStripMenuItem.Name = "addRightSleeveToolStripMenuItem";
+            resources.ApplyResources(this.addRightSleeveToolStripMenuItem, "addRightSleeveToolStripMenuItem");
+            this.addRightSleeveToolStripMenuItem.Tag = "SLEEVE0";
+            this.addRightSleeveToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addRightSleeveToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addLeftPantToolStripMenuItem
+            // 
+            this.addLeftPantToolStripMenuItem.Name = "addLeftPantToolStripMenuItem";
+            resources.ApplyResources(this.addLeftPantToolStripMenuItem, "addLeftPantToolStripMenuItem");
+            this.addLeftPantToolStripMenuItem.Tag = "PANTS1";
+            this.addLeftPantToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addLeftPantToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
+            // 
+            // addRightPantToolStripMenuItem
+            // 
+            this.addRightPantToolStripMenuItem.Name = "addRightPantToolStripMenuItem";
+            resources.ApplyResources(this.addRightPantToolStripMenuItem, "addRightPantToolStripMenuItem");
+            this.addRightPantToolStripMenuItem.Tag = "PANTS0";
+            this.addRightPantToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
+            this.addRightPantToolStripMenuItem.Click += new System.EventHandler(this.createToolStripMenuItem_Click);
             // 
             // cloneToolStripMenuItem
             // 
@@ -507,5 +628,17 @@
         private Controls.PictureButtonControl bootsButtonControl;
         private MetroFramework.Controls.MetroButton helpButton;
         private MetroFramework.Controls.MetroCheckBox hideBoundingBoxCheckBox;
+        private System.Windows.Forms.ToolStripMenuItem addHeadToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addTorsoToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addLeftArmToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addRightArmToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addLeftLegToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addRightLegToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addHatToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addJacketToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addLeftSleeveToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addRightSleeveToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addLeftPantToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addRightPantToolStripMenuItem;
     }
 }
