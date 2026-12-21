@@ -226,6 +226,7 @@ namespace PckStudio.Forms.Editor
             if (MessageBox.Show("Import custom model project file? Your current work will be lost!", "", MessageBoxButtons.YesNo, MessageBoxIcon.Exclamation, MessageBoxDefaultButton.Button1) == DialogResult.Yes && openFileDialog.ShowDialog() == DialogResult.OK)
             {
                 SkinModelInfo modelInfo = SkinModelImporter.Default.Import(openFileDialog.FileName);
+
                 if (modelInfo is not null)
                 {
                     EditorValue.SetModelInfo(modelInfo);

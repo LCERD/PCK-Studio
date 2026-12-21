@@ -181,7 +181,7 @@ namespace PckStudio.ModelSupport
         {
             var boundingBox = new BoundingBox(element.From, element.To);
             Vector3 pos = boundingBox.Start.ToNumericsVector();
-            Vector3 size = boundingBox.Volume.ToNumericsVector();
+            Vector3 size = new Vector3((int)Math.Round(boundingBox.Volume.X), (int)Math.Round(boundingBox.Volume.Y), (int)Math.Round(boundingBox.Volume.Z));
             Vector2 uv = element.UvOffset;
 
             pos = TranslateToInternalPosition(outlineName, pos, size, new Vector3(1, 1, 0));
