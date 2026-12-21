@@ -171,23 +171,16 @@ namespace PckStudio.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to 7.1.2
+        ///   Looks up a localized string similar to 7.1.3
         ///=====
-        ///
-        ///Changes:
-        ///-Importing bedrock skin models will no longer flip UVs automatically
-        ///-Importing bedrock skin models will no longer set OFFSET parameters
-        ///
-        ///Bug Fixes:
-        ///-Fixed a bug where the GRF Editor would hide the entire program when closed
-        ///-Fixed a bug where &quot;BODYARMOR&quot; boxes would become &quot;BODY&quot; boxes when importing Bedrock skin models
-        ///-Made a temporary fix for a bug where 5.0 BlockBench skin models would not import properly. Full support is planned.
-        ///
-        ///7.1.1
-        ///=====
-        ///
-        ///Bug Fixes:
-        ///-Fixed ca [rest of string was truncated]&quot;;.
+        ///Additions:
+        ///-Added &quot;Help&quot; button to the skin editor to redirect the user to the LCE Skin article on the Minecraft Wiki
+        ///-Added &quot;CONVERT TO FOLDER&quot; button for SkinDataFiles in the main editor
+        ///-Added double click functionality for SkinDataFiles to convert to folder
+        ///-Added ability to drop folders into the audio editor
+        ///-Added the ability for editors to set the box version of the pack
+        ///-Added check for defined capes that do not exist to avoid crashing other players online
+        ///-Added a checkbox to h [rest of string was truncated]&quot;;.
         /// </summary>
         public static string CHANGELOG {
             get {

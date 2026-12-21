@@ -1,3 +1,60 @@
+7.1.3
+=====
+Additions:
+-Added "Help" button to the skin editor to redirect the user to the LCE Skin article on the Minecraft Wiki
+-Added "CONVERT TO FOLDER" button for SkinDataFiles in the main editor
+-Added double click functionality for SkinDataFiles to convert to folder
+-Added ability to drop folders into the audio editor
+-Added the ability for editors to set the box version of the pack
+-Added check for defined capes that do not exist to avoid crashing other players online
+-Added a checkbox to hide the bounding box for selected cubes in the skin editor
+-Added setting for using the display names for skins upon extraction instead of the raw file name in the main editor
+-Added setting to disable writing parameters for extracted files in the main editor
+
+Changes:
+-Custom skin parts now flip the south UV in the skin editor according to XMLVERSION, as is accurate to game behavior
+-Removed unused WAV to Binka compression level up/down control from the audio editor
+-Renamed "Import" button to "Import Texture" in the skin editor for clarity
+-Renamed "Export" button to "Export Texture" in the skin editor for clarity
+-Renamed "Import Skin" button to "Import Model" button in the skin editor for clarity
+-Renamed "Export Skin" button to "Export Model" button in the skin editor for clarity
+-Moved some buttons in the skin editor around
+-Convert to folder feature for SkinDataFiles now work with any DataFile (".pck") but is only enabled for SkinDataFiles for now
+-"Create Animation" button in the texture atlas editor now uses the selected tile from the atlas in the texture atlas editor
+-Only .binka files can now be added via drag and drop in the audio editor
+-Renamed "Create" button to "Done" in the skin editor
+-The inflate up/down control in any box editor is no longer disabled when box version does not support the feature
+-The user will now be prompted to change box versions when attempting to use the inflate up/down control in any box editor
+-Skin icons are now redrawn in the main editor form when modified in the box editor
+-Image errors now print the path of the offending file in the main form for clarity
+-Grouped tiles and large tiles now properly skip as if it were one tile in the texture atlas editor
+-Attempting to import a skin model without a texture in the skin editor will now prompt the user to select a texture
+-Imported BlockBench models will now have cube dimensions rounded in order to avoid floating point precision errors in the skin editor
+-"Add Box" is now a drop down to create any default skin part box instead of a button to create the default player head box in the skin editor
+
+Bug Fixes:
+-Fix for a bug where base torso, arms and legs did not flip the south UV based on skin type in the skin editor
+-Fix for armor scaling values not being large enough in the skin editor
+-Fix for a logical error making custom skin icons with a larger resolution crunched down to 64x64
+-Fix for a bug where the treeview would not draw if there was only one file entry
+-Fix for a bug where grouped textures were being changed while groups were turned off in the texture atlas editor
+-Fix for a bug where grouped textures were being replaced as groups while groups were turned off in the texture atlas editor
+-Fix for a bug where grouped texture animations were editable while groups were turned off in the texture atlas editor
+-Fix for a bug where saved animations were not updating/showing when closing the texture atlas editor without saving in the texture atlas editor
+-Fix for a bug where autosave created duplicate animations of new animations when exiting the texture atlas editor
+-Fix for a crash when moving skins files too far up/down in the main editor
+-Fix for a bug where add file prompt showed paths with backslashes instead of forward slashes in the main editor
+-Fix for the X being covered in the numeric input prompt
+-Fix for a bug where the intended default color for tinted tiles were not appearing by default in the texture atlas editor
+-Fix for a bug where extraction of grouped tiles were not working properly in the texture atlas editor
+-Fix for a bug where flowing liquid tiles were not highlighted properly in the texture atlas editor
+-Fix for a bug where the flowing water tile would not animate in the texture atlas editor
+-Fix for a bug where animated tiles intended to be tinted were not being tinted in the texture atlas editor
+-Fix for an incorrect message box title when converting skins.pck to a folder in the main editor
+-Fix for a crash regarding a null texture error when importing json in the skin editor
+-Fix for armor skin box types not being offset correctly in the skin editor
+-Fix for armor skin box types not being imported from bedrock formats in the skin editor
+
 7.1.2
 =====
 

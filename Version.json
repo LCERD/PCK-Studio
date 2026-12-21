@@ -1,6 +1,6 @@
 {
-    "version": "7.1.2.0",
-    "url": "https://github.com/LCERD/PCK-Studio/releases/download/v7.1.2.0/PCK-Studio.zip",
+    "version": "7.1.3.0",
+    "url": "https://github.com/LCERD/PCK-Studio/releases/download/v7.1.3.0/PCK-Studio.zip",
     "changelog": "https://raw.githubusercontent.com/LCERD/PCK-Studio/main/CHANGELOG.md",
     "mandatory": false
 }
