@@ -125,19 +125,11 @@ namespace PckStudio.Rendering
 
                 // set box armor visibility appropriately
                 head.HandleArmorFlags(ShowArmorMask);
-                waist.HandleArmorFlags(ShowArmorMask);
-                belt.HandleArmorFlags(ShowArmorMask);
                 body.HandleArmorFlags(ShowArmorMask);
                 rightArm.HandleArmorFlags(ShowArmorMask);
                 leftArm.HandleArmorFlags(ShowArmorMask);
                 rightLeg.HandleArmorFlags(ShowArmorMask);
-                rightLegging.HandleArmorFlags(ShowArmorMask);
-                rightSock.HandleArmorFlags(ShowArmorMask);
-                rightBoot.HandleArmorFlags(ShowArmorMask);
                 leftLeg.HandleArmorFlags(ShowArmorMask);
-                leftLegging.HandleArmorFlags(ShowArmorMask);
-                leftSock.HandleArmorFlags(ShowArmorMask);
-                leftBoot.HandleArmorFlags(ShowArmorMask);
             }
         }
         public bool ShowTools { get; set; } = false;
@@ -250,14 +242,6 @@ namespace PckStudio.Rendering
         private CubeMeshCollection leftLeg;
         private CubeMeshCollection tool0;
         private CubeMeshCollection tool1;
-        private CubeMeshCollection waist;
-        private CubeMeshCollection belt;
-        private CubeMeshCollection rightLegging;
-        private CubeMeshCollection leftLegging;
-        private CubeMeshCollection rightSock;
-        private CubeMeshCollection leftSock;
-        private CubeMeshCollection rightBoot;
-        private CubeMeshCollection leftBoot;
 
         private float animationCurrentRotationAngle;
         private float animationRotationSpeed = 16f;
@@ -307,17 +291,17 @@ namespace PckStudio.Rendering
                 { "PANTS0"  , rightLeg },
                 { "PANTS1"  , leftLeg },
 
-                { "WAIST"  , waist },
-                { "LEGGING0"  , rightLegging},
-                { "LEGGING1"  , leftLegging},
-                { "SOCK0"  , rightSock},
-                { "SOCK1"  , leftSock},
-                { "BOOT0"  , rightBoot},
-                { "BOOT1"  , leftBoot},
+                { "WAIST"  , body },
+                { "LEGGING0"  , rightLeg},
+                { "LEGGING1"  , leftLeg},
+                { "SOCK0"  , rightLeg},
+                { "SOCK1"  , leftLeg},
+                { "BOOT0"  , rightLeg},
+                { "BOOT1"  , leftLeg},
                 { "ARMARMOR0", rightArm },
                 { "ARMARMOR1", leftArm },
                 { "BODYARMOR"  , body },
-                { "BELT"  , belt },
+                { "BELT"  , body },
             };
             CalculateSkinBounds();
             InitializeArmorData();
@@ -356,9 +340,6 @@ namespace PckStudio.Rendering
             body.AddNamed("DefaultBody",new(-4, 0, -2), new(8, 12, 4), new(16, 16));
             body.AddNamed("DefaultBodyOverlay", new(-4, 0, -2), new(8, 12, 4), new(16, 32), OverlayScale);
 
-            waist ??= new CubeMeshCollection("Waist", GameConstants.SkinBodyTranslation.ToOpenTKVector(), GameConstants.SkinBodyPivot.ToOpenTKVector());
-            belt ??= new CubeMeshCollection("Belt", GameConstants.SkinBodyTranslation.ToOpenTKVector(), GameConstants.SkinBodyPivot.ToOpenTKVector());
-
             rightArm ??= new CubeMeshCollection("Right Arm", GameConstants.SkinRightArmTranslation.ToOpenTKVector(), GameConstants.SkinRightArmPivot.ToOpenTKVector());
             rightArm.AddNamed("DefaultRightArm",new(-3, -2, -2), new(4, 12, 4), new(40, 16));
             rightArm.AddNamed("DefaultRightArmOverlay", new(-3, -2, -2), new(4, 12, 4), new(40, 32), OverlayScale);
@@ -371,17 +352,9 @@ namespace PckStudio.Rendering
             rightLeg.AddNamed("DefaultRightLeg",new(-2, 0, -2), new(4, 12, 4), new(0, 16));
             rightLeg.AddNamed("DefaultRightLegOverlay", new(-2, 0, -2), new(4, 12, 4), new(0, 32), OverlayScale);
 
-            rightLegging ??= new CubeMeshCollection("Right Legging", GameConstants.SkinRightLegTranslation.ToOpenTKVector(), GameConstants.SkinRightLegPivot.ToOpenTKVector());
-            rightSock ??= new CubeMeshCollection("Right Sock", GameConstants.SkinRightLegTranslation.ToOpenTKVector(), GameConstants.SkinRightLegPivot.ToOpenTKVector());
-            rightBoot ??= new CubeMeshCollection("Right Boot", GameConstants.SkinRightLegTranslation.ToOpenTKVector(), GameConstants.SkinRightLegPivot.ToOpenTKVector());
-
             leftLeg ??= new CubeMeshCollection("Left Leg", GameConstants.SkinLeftLegTranslation.ToOpenTKVector(), GameConstants.SkinLeftLegPivot.ToOpenTKVector());
             leftLeg.AddNamed("DefaultLeftLeg",new(-2, 0, -2), new(4, 12, 4), new(16, 48));
             leftLeg.AddNamed("DefaultLeftLegOverlay", new(-2, 0, -2), new(4, 12, 4), new(0, 48), OverlayScale);
-
-            leftLegging ??= new CubeMeshCollection("Left Legging", GameConstants.SkinLeftLegTranslation.ToOpenTKVector(), GameConstants.SkinLeftLegPivot.ToOpenTKVector());
-            leftSock ??= new CubeMeshCollection("Left Sock", GameConstants.SkinLeftLegTranslation.ToOpenTKVector(), GameConstants.SkinLeftLegPivot.ToOpenTKVector());
-            leftBoot ??= new CubeMeshCollection("Left Boot", GameConstants.SkinLeftLegTranslation.ToOpenTKVector(), GameConstants.SkinLeftLegPivot.ToOpenTKVector());
         }
 
         private void InitializeCapeData()
