@@ -485,17 +485,25 @@ namespace PckStudio.ModelSupport
             }
             return name.ToLower() switch
             {
-                "helmet"      => "HEAD",
-                "rightarm"    => "ARM0",
-                "leftarm"     => "ARM1",
-                "rightleg"    => "LEG0",
-                "leftleg"     => "LEG1",
-                "hat"         => "HEADWEAR",
-                "rightsleeve" => "SLEEVE0",
-                "leftsleeve"  => "SLEEVE1",
-                "rightpants"  => "PANTS0",
-                "leftpants"   => "PANTS1",
-                _             => name,
+                "helmet"        => "HEAD",
+                "rightarm"      => "ARM0",
+                "leftarm"       => "ARM1",
+                "rightleg"      => "LEG0",
+                "leftleg"       => "LEG1",
+                "hat"           => "HEADWEAR",
+                "rightsleeve"   => "SLEEVE0",
+                "leftsleeve"    => "SLEEVE1",
+                "rightpants"    => "PANTS0",
+                "leftpants"     => "PANTS1",
+                "rightlegging"  => "LEGGING0",
+                "leftlegging"   => "LEGGING1",
+                "rightsock"     => "SOCK0",
+                "leftsock"      => "SOCK1",
+                "rightboot"     => "BOOT0",
+                "leftboot"      => "BOOT1",
+                "rightarmarmor" => "ARMARMOR0",
+                "leftarmarmor"  => "ARMARMOR1",
+                _               => name,
             };
         }
 

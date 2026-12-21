@@ -48,6 +48,21 @@ namespace PckStudio.Core.Skin
             "PANTS1",
         };
 
+        public static readonly string[] ArmorTypes = new string[]
+        {
+            "WAIST",
+            "LEGGING0",
+            "LEGGING1",
+            "SOCK0",
+            "SOCK1",
+            "BOOT0",
+            "BOOT1",
+            "ARMARMOR1",
+            "ARMARMOR0",
+            "BODYARMOR",
+            "BELT",
+        };
+
         public static Dictionary<int, SkinAnimFlag> KnownHashes = new Dictionary<int, SkinAnimFlag>()
         {
             [unchecked((int)0x9560320c)] = SkinAnimFlag.HEAD_DISABLED,              // HEAD     -4 -8 -4 8  8 8  0  0 0 0 0
@@ -84,7 +99,7 @@ namespace PckStudio.Core.Skin
             [unchecked((int)0x176f238a)] = SkinAnimFlag.LEFT_PANTS_DISABLED,  // PANTS1   -2  0 -2 4 12 4  0 48 0 0 0
         };
 
-        public static readonly string[] ValidBoxTypes = BaseTypes.Concat(OverlayTypes).ToArray();
+        public static readonly string[] ValidBoxTypes = BaseTypes.Concat(OverlayTypes).Concat(ArmorTypes).ToArray();
 
         public string Type { get; }
         public Vector3 Pos { get; }
