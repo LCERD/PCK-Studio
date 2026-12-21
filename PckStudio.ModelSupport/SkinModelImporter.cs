@@ -299,6 +299,21 @@ namespace PckStudio.ModelSupport
             {
                 texture = Image.FromFile(texturePath).ReleaseFromFile();
             }
+            else
+            {
+                using var ofd = new OpenFileDialog();
+                ofd.DefaultExt = ".png";
+                ofd.Filter = "Image|*.png;";
+                ofd.Multiselect = false;
+                if(ofd.ShowDialog() == DialogResult.OK)
+                {
+                    texture = Image.FromFile(ofd.FileName);
+                }
+                else
+                {
+                    return null;
+                }
+            }
 
             return CreateSkinModelInfo(texture, boxes, Enumerable.Empty<SkinPartOffset>());
         }
