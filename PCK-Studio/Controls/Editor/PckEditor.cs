@@ -1538,10 +1538,10 @@ namespace PckStudio.Controls
                     importedAsset.TryGetParameter(themeNameLabel, out themeName);
                     importedAsset.TryGetParameter(themeNameIDLabel, out themeNameID);
 
-                    if (!locFile.HasLocEntry(skin_key) && !String.IsNullOrEmpty(displayName))
+                    if (!String.IsNullOrEmpty(skin_key) && !locFile.HasLocEntry(skin_key) && !String.IsNullOrEmpty(displayName))
                         locFile.AddLocKey(skin_key, displayName);
 
-                    if (!locFile.HasLocEntry(themeNameID) && !String.IsNullOrEmpty(themeName))
+                    if (!String.IsNullOrEmpty(themeNameID) && !locFile.HasLocEntry(themeNameID) && !String.IsNullOrEmpty(themeName))
                         locFile.AddLocKey(themeNameID, themeName);
 
                     addSkin = true;
