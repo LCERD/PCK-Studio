@@ -5,7 +5,7 @@ namespace PckStudio.Core.Skin
 {
     public sealed class SkinIdentifier : IFormattable
     {
-        public int Id { get; }
+        public int Id { get; } = -1; // 0 is a valid ID, -1 is not. If a skin is failed to set, this shouldn't be returning a valid ID
 
         public SkinIdentifier(int id)
         {
