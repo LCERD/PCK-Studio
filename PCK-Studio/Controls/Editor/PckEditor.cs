@@ -772,6 +772,27 @@ namespace PckStudio.Controls
         {
             Bitmap customIcon = new Bitmap(Resources.CUSTOM_SKIN_ICON.Width, Resources.CUSTOM_SKIN_ICON.Height);
 
+            // fix for abnormal cape textures that are smaller than normal
+            if (capeTexture.Width < 64 || capeTexture.Height < 32)
+            {
+                Bitmap resized = new Bitmap(64, 32);
+
+                using (Graphics gfx = Graphics.FromImage(resized))
+                {
+                    gfx.InterpolationMode = InterpolationMode.NearestNeighbor;
+                    gfx.PixelOffsetMode = PixelOffsetMode.Half;
+                    gfx.SmoothingMode = SmoothingMode.None;
+                    gfx.CompositingMode = CompositingMode.SourceCopy;
+
+                    gfx.DrawImage(
+                        capeTexture,
+                        new Rectangle(0, 0, 64, 32)
+                    );
+                }
+
+                capeTexture = resized;
+            }
+
             float textureScaleX = capeTexture.Width / 64f;   // minecraft capes always have a width of 64
             float textureScaleY = capeTexture.Height / 32f; // minecraft capes always have a height of 32
 
