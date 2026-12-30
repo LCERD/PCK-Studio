@@ -880,7 +880,7 @@ namespace PckStudio.Controls
         {
             if (skin == null)
                 return GetDefaultSkinNodeIconKey(SkinANIM.Empty);
-            else if (!Settings.Default.UseCustomSkinIcons || skin.Identifier.Id != -1) // if the ID is not valid, do not draw the icon and do not poison the list with bad IDs
+            else if (!Settings.Default.UseCustomSkinIcons || skin.Identifier.Id == -1) // if the ID is not valid, do not draw the icon and do not poison the list with bad IDs
                 return GetDefaultSkinNodeIconKey(skin.Anim);
 
             string id = "dlcskin" + skin.Identifier.ToString();
