@@ -1514,6 +1514,10 @@ namespace PckStudio.Controls
                     continue;
                 }
 
+                if (importedAsset.Type == PckAssetType.SkinFile || importedAsset.Type == PckAssetType.CapeFile)
+                {
+                    GetNodeIconKey(importedAsset, true); // reset node icon if it's a skin or cape so previously used icons of the same name are not used by accident
+                }
                 EditorValue.File.AddAsset(importedAsset);
 
                 if(importedAsset.Type == PckAssetType.SkinFile && locFile != null)
